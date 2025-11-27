@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: cs_shw
+Version: 0.1.0
+Summary: Python programs for 6th, 7th, and 8th grade – organized as a reusable package
+Author: SHWETA OHRI
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.6
+Requires-Dist: pandas
+Dynamic: author
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
